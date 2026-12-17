@@ -1,313 +1,92 @@
+<div align="center">
+
 # 👋 Hey, I'm Zayn Stark
 
-### `Zorin16` • Cyber Security Student • Developer • Builder
+### Cyber Security Student • Android Developer • Builder
 
-I'm a **Cyber Security student** focused on learning by building real projects.
+I learn by building real things — Android apps, browser extensions, and automation
+tools that solve problems I actually have. Then I break them, understand them, and fix them.
 
-My interests sit at the intersection of **Cyber Security, software development, browser extensions, automation, Linux, networking, and system analysis**.
+[![GitHub followers](https://img.shields.io/github/followers/Zorin16?style=for-the-badge&logo=github&label=Followers&color=FFD028&labelColor=1a1a1a)](https://github.com/Zorin16)
+[![Profile views](https://komarev.com/ghpvc/?username=Zorin16&style=for-the-badge&color=14B8A6&label=PROFILE+VIEWS)](https://github.com/Zorin16)
 
-I enjoy taking an idea, figuring out how it works, building a practical solution, and improving it along the way.
+</div>
 
 ---
 
-## 🧑‍💻 About Me
+## 🚀 Featured Projects
 
-* 🎓 Cyber Security student
-* 💻 Learning and practicing **programming & software development**
-* 🔐 Building my foundation in **Cyber Security**
-* 🧩 Developing **Chrome/browser extensions**
-* ⚙️ Exploring **browser automation and workflow automation**
-* 🐧 Learning and experimenting with **Linux**
-* 🌐 Studying **computer networking**
-* 🔎 Exploring **application and security analysis**
-* 🚀 Learning **Git, GitHub & GitHub Actions**
-* 🎨 Interested in clean, simple and practical UI design
+| Project | What it does | Tech |
+| :--- | :--- | :--- |
+| 🧲 **[MemePocket](https://github.com/Zorin16/MemePocket)** | Clip memes from any app into a private pocket — drag-select, copy, share, no gallery clutter. Floating bubble, assistant & volume shortcuts, trash, in-app OTA updates. | Kotlin · Jetpack Compose |
+| 📼 **[TapeDeck](https://github.com/Zorin16/tape-deck)** | Fixes a scattered old music collection automatically — identifies songs, embeds high-res covers, synced lyrics and clean tags. | Kotlin · Jetpack Compose |
+| 🔊 **[WAudioSticker](https://github.com/Zorin16/WAudioSticker)** | WhatsApp audio stickers with an on-device bot — send a command, get a sticker with sound. Dolby Vision video conversion and OTA updates included. | Kotlin · Node.js · FFmpeg |
+| 🎫 **[Ticketmaster SMS Automator](https://github.com/Zorin16/ticketmaster-sms-automator)** | Chrome extension automating multi-region account registration and SMS verification flows. | JavaScript · Chrome APIs |
+
+> 📦 All my Android apps ship as signed APKs from **GitHub Releases** with built-in
+> **OTA updates** — built and published automatically by GitHub Actions.
+
+---
+
+## 🛠️ What I Work With
+
+**Android Development**
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white)
+
+**Languages & Web**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+
+**Tools & Platforms**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 
 ---
 
 ## 🔐 Cyber Security
 
-Cyber Security is my primary field of study.
+Studying security the hands-on way — by understanding how systems really work:
 
-Currently building my understanding of:
+- 🌐 **Networking** — TCP/IP, DNS, HTTP/HTTPS, and how traffic actually moves
+- 📱 **Application analysis** — APK inspection, permissions, and app behavior
+- 🧩 **Browser extensions** — Manifest, content scripts, browser APIs, automation
+- 🐧 **Linux** — daily-driving it, breaking it, fixing it
+- 🤖 **Automation** — scripts and tools that remove repetitive work
+
+---
+
+## 📈 GitHub Stats
+
+<div align="center">
+
+![Zayn's GitHub stats](https://github-readme-stats.vercel.app/api?username=Zorin16&show_icons=true&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Zorin16&layout=compact&theme=tokyonight&hide_border=true)
+
+</div>
+
+---
+
+## 🧭 How I Learn
 
 ```text
-Cyber Security Fundamentals
-        ↓
-Computer Networks
-        ↓
-Operating Systems
-        ↓
-Web Technologies
-        ↓
-Web Security
-        ↓
-Application & Security Analysis
+Learn  →  Build  →  Break  →  Understand  →  Fix  →  Improve
 ```
 
-I'm particularly interested in understanding how systems, applications, browsers and networks work so I can eventually build and analyze them from a security perspective.
+Every project here started as a real annoyance in my own life.
+If it doesn't solve a problem, I don't ship it.
 
----
+<div align="center">
 
-## 💻 Development
+### ⚔️ Zayn Stark — Learn. Build. Analyze. Improve.
 
-I'm learning software development alongside my Cyber Security studies.
+**Cyber Security × Development × Automation**
 
-### Languages
-
-```text
-Python
-JavaScript
-HTML
-CSS
-```
-
-I'm focusing less on collecting programming languages and more on becoming comfortable with **actually building things**.
-
----
-
-## 🧩 Browser Extensions
-
-One of my practical areas of development is **Chrome Extensions**.
-
-I've been working with:
-
-* Chrome Extension architecture
-* Manifest-based extensions
-* JavaScript
-* HTML/CSS interfaces
-* Content scripts
-* Browser APIs
-* Form interaction
-* Workflow automation
-* Extension debugging
-* Packaging and publishing extensions
-
-My goal is to understand not only how to make an extension work, but also how the browser and extension interact behind the scenes.
-
----
-
-## ⚙️ Automation
-
-I'm interested in using automation to remove repetitive work.
-
-Areas I'm exploring:
-
-```text
-Browser Automation
-       ↓
-JavaScript
-       ↓
-Browser Extensions
-       ↓
-Workflow Automation
-       ↓
-GitHub Actions
-```
-
-I like practical automation projects where a small tool can turn a repetitive process into a simple workflow.
-
----
-
-## 🐧 Linux
-
-I'm learning Linux as part of developing a stronger understanding of operating systems and security.
-
-I've experimented with lightweight Linux environments such as **Lubuntu** and continue learning:
-
-* Linux commands
-* File systems
-* Permissions
-* Processes
-* Packages
-* System configuration
-* Development environments
-* Troubleshooting
-
----
-
-## 🌐 Networking
-
-Computer networking is an important part of my Cyber Security learning.
-
-Currently building my understanding of:
-
-* IP addressing
-* TCP/IP
-* Ports
-* Protocols
-* DNS
-* HTTP/HTTPS
-* Network communication
-* Client/server architecture
-* Basic network security concepts
-
-My goal is to develop a strong networking foundation before moving deeper into security.
-
----
-
-## 🔎 Security & Application Analysis
-
-I'm also interested in understanding how applications behave and how their components can be analyzed.
-
-Things I'm exploring include:
-
-* APK/application analysis
-* Security scanning
-* Understanding application behavior
-* Browser DevTools
-* Basic vulnerability concepts
-* Security tools and their results
-
-I'm still learning in this area and focusing on developing the fundamentals properly.
-
----
-
-## 🛠️ Tools I'm Learning
-
-| Area                | Tools / Technologies                |
-| ------------------- | ----------------------------------- |
-| Development         | Python, JavaScript, HTML, CSS       |
-| Version Control     | Git, GitHub                         |
-| Automation          | GitHub Actions, Browser Automation  |
-| Browser Development | Chrome Extensions, DevTools         |
-| Operating Systems   | Linux, Lubuntu                      |
-| Security            | VirusTotal, Security Analysis Tools |
-| Web                 | HTTP/HTTPS, Web Technologies        |
-| Networking          | TCP/IP, DNS, Ports & Protocols      |
-
----
-
-## 📚 Currently Learning
-
-### 🔐 Cyber Security
-
-Building strong fundamentals in security, systems and applications.
-
-### 🌐 Networking
-
-Strengthening my understanding of networking because it's one of the foundations of Cyber Security.
-
-### 💻 Programming
-
-Improving my Python and JavaScript through practical projects.
-
-### 🐧 Linux
-
-Getting more comfortable with Linux administration, troubleshooting and system concepts.
-
-### ⚙️ Automation
-
-Learning how to connect scripts, browser extensions and GitHub workflows to automate tasks.
-
-### 🚀 Git & GitHub
-
-Learning better development workflows, repositories, branches, commits and **GitHub Actions/CI workflows**.
-
----
-
-## 🚀 Projects
-
-Most of my projects are experiments and practical tools built while learning.
-
-### 🧩 Browser Extensions
-
-Building extensions around browser-based workflows and automation.
-
-### ⚙️ Automation Tools
-
-Creating small tools that simplify repetitive browser and software workflows.
-
-### 🔐 Security Experiments
-
-Learning through security analysis, application testing and exploring how different systems behave.
-
----
-
-## 🧠 How I Learn
-
-I prefer **learning by building**.
-
-Instead of only following tutorials, I try to turn what I'm learning into something practical.
-
-```text
-Learn
-  ↓
-Build
-  ↓
-Break
-  ↓
-Understand
-  ↓
-Fix
-  ↓
-Improve
-```
-
-Every project doesn't need to be perfect.
-
-The important part is understanding **why it works**.
-
----
-
-## 🎯 My Direction
-
-I'm currently building my foundation rather than claiming to be an expert.
-
-My long-term direction is to combine:
-
-```text
-        Cyber Security
-              +
-        Programming
-              +
-         Networking
-              +
-        Linux / Systems
-              +
-          Automation
-              ↓
-     Security Engineering
-```
-
-I want to become capable of **building software, understanding systems, and thinking about them from a security perspective**.
-
----
-
-## ⚡ A Little About Me
-
-I usually don't stop at:
-
-> "It works."
-
-My next question is:
-
-> **"Why does it work?"**
-
-And after that:
-
-> **"Can I make it better?"**
-
----
-
-## 📫 GitHub
-
-Most of my repositories are part of my learning journey.
-
-Some are experiments.
-
-Some are tools.
-
-Some are projects that started as a simple idea and became something much bigger.
-
-I'm documenting that journey here.
-
----
-
-# ⚔️ Zayn Stark
-
-**Learn. Build. Analyze. Improve.**
-
-```text
-Cyber Security × Development × Automation
-```
+</div>
